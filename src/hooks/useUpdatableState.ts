@@ -128,5 +128,5 @@ function isStateInitializer<S>(value: StateValue<S>): value is () => S {
 function isStateUpdater<S>(
     value: SetStateAction<S>
 ): value is (prevState: S) => S {
-    return typeof value === 'function';
+    return typeof value == 'function';
 }
